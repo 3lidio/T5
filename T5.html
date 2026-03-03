@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Master Portfolio - Versão Premium</title>
+
+<style>
+
+/* ================= GLOBAL ================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+    color:#1e293b;
+}
+
+/* ================= NAVBAR ================= */
+.navbar{
+    position:fixed;
+    top:0;
+    width:100%;
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    padding:22px;
+    background:white;
+    box-shadow:0 4px 30px rgba(0,0,0,0.05);
+    z-index:1000;
+}
+
+.navbar a{
+    color:#2563eb;
+    font-weight:600;
+    text-decoration:none;
+}
+
+.navbar a:hover{
+    color:#1e40af;
+}
+
+/* ================= HERO ================= */
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(135deg,#3b82f6,#6366f1);
+    color:white;
+    padding:40px;
+}
+
+.hero h1{
+    font-size:5rem;
+    font-weight:800;
+}
+
+.hero p{
+    max-width:900px;
+    font-size:1.4rem;
+    margin-top:20px;
+    line-height:1.8;
+}
+
+/* ================= SECTIONS ================= */
+.section{
+    padding:140px 12%;
+}
+
+.section h2{
+    font-size:3rem;
+    margin-bottom:60px;
+    border-left:8px solid #3b82f6;
+    padding-left:20px;
+}
+
+/* ================= GRID CARDS ================= */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:40px;
+}
+
+.card{
+    background:white;
+    padding:40px;
+    border-radius:30px;
+    box-shadow:0 15px 50px rgba(0,0,0,0.05);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-15px);
+    box-shadow:0 25px 60px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    color:#2563eb;
+    margin-bottom:20px;
+}
+
+/* ================= TABLE ================= */
+.table-style{
+    width:100%;
+    border-collapse:collapse;
+    border-radius:25px;
+    overflow:hidden;
+    background:white;
+    box-shadow:0 20px 50px hsl(0, 14%, 93%);
+}
+
+.table-style th{
+    background:#3b82f6;
+    color:white;
+    padding:22px;
+}
+
+.table-style td{
+    padding:22px;
+    border-bottom:1px solid #e2e8f0;
+}
+
+.table-style tr:hover{
+    background:#e0f2fe;
+}
+
+/* ================= T3 FLEX LAYOUT ================= */
+
+.t3-container{
+    display:flex;
+    flex-direction:column;
+    background:white;
+    border-radius:40px;
+    box-shadow:0 25px 70px #fffffff8;
+    overflow:hidden;
+}
+
+.t3-container nav{
+    background:#029af1;
+    padding:15px;
+    text-align:center;
+}
+
+.t3-container nav a{
+    color:white;
+    text-decoration:none;
+    margin:10px;
+    font-weight:bold;
+}
+
+.t3-container nav a:hover{
+    color:yellow;
+}
+
+.t3-container main{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+}
+
+/* LINHA 1 */
+.linha1{
+    flex:1;
+    display:flex;
+}
+
+.box{
+    flex:1;
+    border:1px solid rgb(5,150,235);
+    text-align:center;
+    padding:40px;
+    background:#ffffff;
+}
+
+/* SIDEBAR */
+#div5{
+    flex:1;
+    background:#eaf6ff;
+    text-align:center;
+    padding:40px;
+}
+
+/* LINHA 2 */
+.linha2{
+    flex:1;
+    display:flex;
+    flex-wrap:wrap;
+}
+
+.box2{
+    flex:1;
+    border:1px solid rgb(5,130,247);
+    text-align:center;
+    padding:40px;
+    background:#fcf9f9;
+}
+
+/* FOOTER T3 */
+#div11{
+    background:#0175e2;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* ================= FOOTER SITE ================= */
+footer{
+    background:white;
+    padding:80px;
+    text-align:center;
+    margin-top:100px;
+    box-shadow:0 -10px 40px rgba(255, 255, 255, 0.05);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<div class="navbar">
+<a href="#inicio">T5</a>
+<a href="#fundamentos"> T1-Fundamentos</a>
+<a href="#seletores">T2-Seletores</a>
+<a href="#layout">T3-Layout</a>
+<a href="#avancado">T4-Avançado</a>
+</div>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="inicio">
+<h1>T5 - A evolução</h1>
+<p>Demonstrando fundamentos sobre: #CSS, Seletores, layouts estruturados e pseudo-classes avançadas.</p>
+</section>
+
+<!-- ================= FUNDAMENTOS ================= -->
+<section class="section" id="fundamentos">
+<h2>Fundamentos sobre CSS.T1</h2>
+<table class="table-style">
+<tr>
+<th>Tema</th>
+<th>Descrição</th>
+</tr>
+<tr><td>Introdução</td><td>CSS define aparência visual, layout, tipografia e responsividade.</td></tr>
+<tr><td>Importância</td><td>Separação entre estrutura e design, melhor manutenção e consistência.</td></tr>
+<tr><td>Tipos</td><td>Inline, Interno e Externo.</td></tr>
+<tr><td>Boas práticas</td><td>Uso de classes reutilizáveis, organização por seções, nomeclatura clara.</td></tr>
+<tr><td>Compatibilidade</td><td>Verificar suporte a navegadores, usar prefixos quando necessário.</td></tr>
+</table>
+</section>
+
+<!-- ================= SELETORES ================= -->
+<section class="section" id="seletores">
+<h2>Seletores CSS.T2</h2>
+<div class="grid">
+<div class="card"><h3>Tag</h3><p>Seleciona todas as tags iguais.</p></div>
+<div class="card"><h3>Classe</h3><p>Seleciona elementos com class.</p></div>
+<div class="card"><h3>ID</h3><p>Seleciona elemento único.</p></div>
+<div class="card"><h3>Universal</h3><p>Seleciona todos os elementos.</p></div>
+<div class="card"><h3>Agrupamento</h3><p>Aplica mesmo estilo a vários seletores.</p></div>
+<div class="card"><h3>Descendente</h3><p>Seleciona elementos dentro de outro elemento.</p></div>
+<div class="card"><h3>Adjacente</h3><p>Seleciona o próximo elemento irmão.</p></div>
+<div class="card"><h3>Filho</h3><p>Seleciona apenas filhos diretos.</p></div>
+</div>
+</section>
+
+<!-- ================= LAYOUT T3 FLEX ================= -->
+<section class="section" id="layout">
+<h2>Layout Estruturado.T3 </h2>
+
+<div class="t3-container">
+
+<nav>
+<h3>MENU</h3>
+</nav>
+
+<main>
+
+<div class="linha1">
+<div class="box">FOTO</div>
+<div class="box">FOTO</div>
+<div class="box">FOTO</div>
+</div>
+
+<div id="div5">
+<h3>SIDE BAR</h3>
+<p>Área lateral para conteúdo complementar, notícias ou links importantes.</p>
+</div>
+
+<div class="linha2">
+<div class="box2">TEXTO</div>
+<div class="box2">TEXTO</div>
+<div class="box2">TEXTO</div>
+<div class="box2">TEXTO</div>
+<div class="box2">TEXTO</div>
+</div>
+
+</main>
+
+<div id="div11">
+FOOTER 
+</div>
+
+</div>
+</section>
+
+<!-- ================= AVANÇADO ================= -->
+<section class="section" id="avancado">
+<h2>Pseudo-classes e Recursos Avançados.T4</h2>
+<div class="grid">
+<div class="card"><h3>:hover</h3><p>Interação visual ao passar o mouse.</p></div>
+<div class="card"><h3>:nth-child()</h3><p>Seleciona elementos por posição específica.</p></div>
+<div class="card"><h3>:first-child</h3><p>Seleciona o primeiro elemento dentro do pai.</p></div>
+<div class="card"><h3>:last-child</h3><p>Seleciona o último elemento dentro do pai.</p></div>
+<div class="card"><h3>:not()</h3><p>Exclui elementos específicos da seleção.</p></div>
+<div class="card"><h3>:checked</h3><p>Estiliza inputs marcados.</p></div>
+<div class="card"><h3>:focus</h3><p>Estiliza elementos quando recebem foco.</p></div>
+<div class="card"><h3>:disabled</h3><p>Estiliza elementos desativados.</p></div>
+</div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+<p>Projeto CSS Master T5</p>
+<p>Desenvolvido por HA7UTAL3</p>
+</footer>
+
+</body>
+</html>

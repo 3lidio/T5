@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Site Completo em Um Menu</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* Página ocupa 100% da tela */
+html, body{
+    height:100%;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+/* MENU */
+nav{
+    background:#029af1;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:10px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+/* CONTAINER PRINCIPAL (liga as linhas) */
+main{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+}
+
+/* LINHA 1 */
+.linha1{
+    flex:1;
+    display:flex;
+}
+
+.box{
+    flex:1;
+    border:1px solid rgb(5, 150, 235);
+    text-align:center;
+    padding:20px;
+    background:#ffffff;
+}
+
+/* DIV 5 */
+#div5{
+    flex:1;
+    background:#eaf6ff;
+    text-align:center;
+    padding:30px;
+}
+
+/* LINHA 2 */
+.linha2{
+    flex:1;
+    display:flex;
+}
+
+.box2{
+    flex:1;
+    border:1px solid rgb(5, 130, 247);
+    text-align:center;
+    padding:20px;
+    background:#fcf9f9;
+}
+
+/* RODAPÉ */
+#div11{
+    background:#0175e2;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+    <a href="#"></a>
+    <a href="#"></a>
+    <a href="#">MENU</a>
+    <a href="#"></a>
+</nav>
+
+<main>
+
+    <div class="linha1">
+        <div class="box">FOTO</div>
+        <div class="box">FOTO</div>
+        <div class="box">FOTO</div>
+    </div>
+
+    <div id="div5">
+        <h3>SIDE BAR</h3>
+        <p></p>
+    </div>
+
+    <div class="linha2">
+        <div class="box2">TEXTO</div>
+        <div class="box2">TEXTO</div>
+        <div class="box2">TEXTO</div>
+        <div class="box2">TEXTO</div>
+        <div class="box2">TEXTO</div>
+    </div>
+
+</main>
+
+<div id="div11">
+    FOOTER
+</div>
+
+</body>
+</html>
+
